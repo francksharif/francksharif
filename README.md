@@ -10,7 +10,7 @@ Experience:
 - Previous Backend Developer @ Faculté de Droit de l'Université de Montréal
 - Previous Fullsack Developer Intern @ Kreezus
 
-![My Github Stats](https://github-readme-stats.vercel.app/api?username=francksharif&theme=radical&show_icons=True)
+[![francksharif's GitHub Stats](https://www.githubstats.tech/api/card?username=francksharif&theme=dracula-pro&size=large&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 
 ### Socials
